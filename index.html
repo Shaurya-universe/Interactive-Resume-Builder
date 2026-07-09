@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <div class="container">
+
+        <div class="form-container">
+            <h1>Interactive Resume Builder</h1>
+            <p>Create your professional resume instantly.</p>
+          
+            <div class="section">
+                <h2>Personal Details</h2>
+                <input type="text"  id="name" placeholder="Full Name">
+                <input type="email" id="email" placeholder="Email">
+                <input type="text" id="phone" placeholder="Phone Number">
+
+                <input
+                    type="text"
+                    id="address"
+                    placeholder="Address">
+
+                <input
+                    type="text"
+                    id="linkedin"
+                    placeholder="LinkedIn Profile">
+
+                <input
+                    type="text"
+                    id="github"
+                    placeholder="GitHub Profile">
+
+                <textarea
+                    id="summary"
+                    rows="5"
+                    placeholder="Profile Summary"></textarea>
+
+            </div>        
+
+            <div class="section">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <label>
+                        <input type="checkbox" value="HTML"> HTML </label>
+                    <label>
+                        <input type="checkbox" value="CSS">
+                        CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="JavaScript">
+                        JavaScript
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="React">
+                        React
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Node.js">
+                        Node.js
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Express">
+                        Express
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="MongoDB">
+                        MongoDB
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Django">
+                        Django
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Python">
+                        Python
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Java">
+                        Java
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="SQL">
+                        SQL
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="Git">
+                        Git
+                    </label>
+
+                </div>
+
+            </div>
+            <div class="section">
+                <div class="heading-row">
+                    <h2>Education</h2>
+                    <button type="button" id="addEducation"> + Add </button>
+                </div>
+
+                <div id="educationContainer">
+                </div>
+
+            </div>
+
+           <div class="section">
+              <div class="heading-row">
+                 <h2>Projects</h2>
+                  <button  type="button" id="addProject">+ Add </button>
+              </div>
+              <div id="projectContainer"></div>
+            </div>
+
+
+            <div class="section">
+
+                <div class="heading-row">
+                    <h2>Experience</h2>
+                    <button
+                        type="button"
+                        id="addExperience">
+                        + Add
+                    </button>
+
+                </div>
+
+                <div id="experienceContainer">
+                </div>
+            </div>
+
+
+            <div class="buttons">
+
+                <button id="clearBtn">
+                    Clear Form
+                </button>
+                <button id="downloadBtn"> Download PDF </button>
+
+            </div>
+
+        </div>
+
+        <div class="preview-container"> 
+           <div id="resume">
+                <div class="resume-header">
+                    <h1 id="previewName"> Your Name </h1>
+                    <p id="previewEmail"> example@email.com</p>
+                    <p id="previewPhone">  +91 XXXXX XXXXX</p>
+                    <p id="previewAddress"> Address</p>
+                    <p id="previewLinks"> LinkedIn | GitHub</p>
+
+                </div>
+
+                <div class="resume-section">
+
+                    <h2>Profile Summary</h2>
+                    <p id="previewSummary">
+                        Your profile summary will appear here.
+                    </p>
+                </div>
+
+                <div class="resume-section">
+
+                    <h2>Skills</h2>
+                    <div id="previewSkills"> 
+                  </div>
+
+                </div>
+
+                <div class="resume-section">
+                    <h2>Education</h2>
+                    <div id="previewEducation">
+                    </div>
+                </div>
+                <div class="resume-section">
+                 <h2>Projects</h2>
+                 <div id="previewProjects"></div>
+                </div>
+
+                <div class="resume-section">
+                    <h2>Experience</h2>
+                    <div id="previewExperience">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
